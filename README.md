@@ -14,7 +14,7 @@ I build software products from the interface to the backend. I'm studying Comput
 | **[Kyber CRM](https://www.pedrolou.dev/en/projetos/kyber-crm)** | Internal business system connecting sales, proposals, project delivery and finances. I work on architecture and full-stack implementation, including a custom MCP server. Next.js, Supabase and PostgreSQL. Private source. |
 | **[Feedback Management](https://github.com/PedroLLou/tcc20261)** | Team graduation project for managing feedback and evaluating software professionals' competencies. My contributions include collaboration workflows, documentation and backend security improvements. React, NestJS, TypeScript and PostgreSQL. [Case study](https://www.pedrolou.dev/en/projetos/tcc) · [Source code](https://github.com/PedroLLou/tcc20261) |
 
-## Open-source projects
+## Public projects
 
 - [agent-handoff](https://github.com/PedroLLou/agent-handoff) — validated agent handoffs, deterministic Markdown and a CLI.
 - [asaas-webhook-kit](https://github.com/PedroLLou/asaas-webhook-kit) — a Node.js webhook inbox with idempotency and conformance scenarios.
